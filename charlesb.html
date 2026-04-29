@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charles do Bronx - O Iluminado</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #121212; /* Fundo escuro para combinar com o tema */
+            color: white;
+        }
+        .nav-link { color: #0d6efd; }
+        .nav-link:hover { color: #0a58ca; }
+    </style>
+</head>
+
+<body>
+
+    <div class="container my-5">
+
+        <header class="bg-primary text-white text-center p-4 rounded shadow-lg mb-4">
+            <h1 class="display-4 fw-bold">Charles "do Bronx" Oliveira: O Iluminado</h1>
+            <hr class="border-light">
+            <img src="img/charles.jpg" alt="Charles do Bronx com o cinturão do UFC" class="img-fluid rounded mb-3" style="max-width: 600px;">
+            <p class="lead"><em>Charles Oliveira comemorando mais uma vitória histórica.</em></p>
+        </header>
+
+        <nav class="nav nav-pills justify-content-center gap-3 mb-5">
+            <a href="#introducao" class="nav-link bg-dark text-white border">Home</a>
+            <a href="#detalhes" class="nav-link bg-dark text-white border">About</a>
+            <a href="#estatisticas" class="nav-link bg-dark text-white border">Statistics</a>
+        </nav>
+
+        <main class="row g-4">
+            
+            <div class="col-lg-8">
+                <section id="introducao" class="mb-5">
+                    <h2 class="text-primary border-bottom pb-2">A Origem de um Campeão</h2>
+                    <article class="p-3 bg-dark rounded shadow-sm"> 
+                        <h3>Charles Oliveira da Silva</h3>
+                        <p class="fs-5">O <strong>"do Bronx"</strong> nasceu no Guarujá. Sua jornada começou no jiu-jitsu, superando limites físicos e sociais.</p>
+                        <p>Hoje ele é o maior finalizador do <strong>UFC</strong>, sendo uma inspiração mundial.</p>
+                    </article>
+                </section>
+
+                <section id="detalhes">
+                    <h2 class="text-primary border-bottom pb-2">Recordes e Conquistas</h2>
+                    
+                    <div class="card bg-dark text-white border-secondary mb-4">
+                        <div class="card-body">
+                            <h5 class="card-title text-warning">Estatísticas de Carreira</h5>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item bg-dark text-white border-secondary">Maior número de finalizações na história do UFC.</li>
+                                <li class="list-group-item bg-dark text-white border-secondary">Recordista de bônus de performance.</li>
+                                <li class="list-group-item bg-dark text-white border-secondary">Ex-campeão peso-leve.</li>
+                                <li class="list-group-item bg-dark text-white border-secondary">Faixa preta de Jiu-Jitsu Brasileiro.</li>
+                            </ul>
+                            <div class="mt-3">
+                                <a href="https://www.ufc.com.br/athlete/charles-oliveira" target="_blank" class="btn btn-outline-primary btn-sm">Ver Perfil Completo</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3 class="h4 mt-4">Top 3 Lutas Inesquecíveis</h3>
+                    <ol class="list-group list-group-numbered shadow-sm">
+                        <li class="list-group-item bg-secondary text-white">Charles vs Michael Chandler</li>
+                        <li class="list-group-item bg-secondary text-white">Charles vs Dustin Poirier</li>
+                        <li class="list-group-item bg-secondary text-white">Charles vs Justin Gaethje</li>
+                    </ol>
+                </section>
+            </div>
+
+            <div class="col-lg-4">
+                <section id="estatisticas" class="mb-4">
+                    <h2 class="h4 text-primary">Estatísticas de Combate</h2>
+                    <div class="table-responsive">
+                        <table class="table table-dark table-hover table-bordered">
+                            <thead class="table-primary">
+                                <tr>
+                                    <th>Categoria</th>
+                                    <th>Vitórias</th>
+                                    <th>Método</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Peso Leve</td>
+                                    <td>34</td>
+                                    <td>Finalização</td>
+                                </tr>
+                                <tr>
+                                    <td>Peso Pena</td>
+                                    <td>Várias</td>
+                                    <td>KO/Sub</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <aside class="alert alert-info bg-dark text-info border-info mb-4">
+                    <h3 class="h5">Curiosidade Extra</h3>
+                    <p class="small mb-0">O apelido "do Bronx" remete às origens humildes de Charles nas comunidades brasileiras.</p>
+                </aside>
+
+                <section id="contato" class="p-3 bg-dark border border-secondary rounded">
+                    <h3 class="h5 text-primary">Envie seu Comentário</h3>
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Nome:</label>
+                            <input type="text" class="form-control form-control-sm" placeholder="Seu nome completo">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">E-mail:</label>
+                            <input type="email" class="form-control form-control-sm" placeholder="email@exemplo.com">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Mensagem:</label>
+                            <textarea class="form-control form-control-sm" rows="3" placeholder="O que você acha do Do Bronx?"></textarea>
+                        </div>
+                        <button type="button" class="btn btn-success w-100">Enviar mensagem</button>
+                    </form>
+                </section>
+            </div>
+        </main>
+
+        <footer class="mt-5 p-4 bg-dark text-center border-top border-secondary rounded-bottom">
+            <p class="mb-1">Para saber mais, visite o <a href="https://www.ufc.com.br" target="_blank" class="text-decoration-none fw-bold">site oficial do UFC</a>.</p>
+            <p class="text-muted small">&copy; 2026 - Desenvolvido por Samueis (Prates e Soares)</p>
+        </footer>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
