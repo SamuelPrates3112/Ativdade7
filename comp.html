@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charles do Bronx - Competições</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #121212;
+            color: white;
+        }
+        .table-vitoria { color: #28a745; font-weight: bold; }
+        .nav-link { color: #0d6efd; }
+        .nav-link:hover { color: #0a58ca; }
+    </style>
+</head>
+
+<body>
+
+    <div class="container my-5">
+
+        <header class="bg-primary text-white text-center p-4 rounded shadow-lg mb-4">
+            <h1 class="display-4 fw-bold">Histórico de Batalhas</h1>
+            <p class="lead">O caminho percorrido pelo recordista de finalizações do UFC</p>
+        </header>
+
+        <nav class="nav nav-pills justify-content-center gap-3 mb-5">
+            <a href="index.html" class="nav-link bg-dark text-white border">Home</a>
+            <a href="comp.html" class="nav-link active bg-primary text-white border">Competições</a>
+        </nav>
+
+        <main>
+            <section id="lista-lutas">
+                <h2 class="text-primary border-bottom pb-2 mb-4">Principais Vitórias no UFC</h2>
+                
+                <div class="table-responsive shadow-lg">
+                    <table class="table table-dark table-hover align-middle">
+                        <thead class="table-primary">
+                            <tr>
+                                <th>Resultado</th>
+                                <th>Oponente</th>
+                                <th>Evento</th>
+                                <th>Método</th>
+                                <th>Round</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="table-vitoria">Vitória</td>
+                                <td>Beneil Dariush</td>
+                                <td>UFC 289</td>
+                                <td>TKO (Socos)</td>
+                                <td>1</td>
+                            </tr>
+                            <tr>
+                                <td class="table-vitoria">Vitória</td>
+                                <td>Justin Gaethje</td>
+                                <td>UFC 274</td>
+                                <td>Finalização (Mata-leão)</td>
+                                <td>1</td>
+                            </tr>
+                            <tr>
+                                <td class="table-vitoria">Vitória</td>
+                                <td>Dustin Poirier</td>
+                                <td>UFC 269</td>
+                                <td>Finalização (Mata-leão)</td>
+                                <td>3</td>
+                            </tr>
+                            <tr>
+                                <td class="table-vitoria">Vitória</td>
+                                <td>Michael Chandler</td>
+                                <td>UFC 262</td>
+                                <td>TKO (Socos) - Ganhou o Cinturão</td>
+                                <td>2</td>
+                            </tr>
+                            <tr>
+                                <td class="table-vitoria">Vitória</td>
+                                <td>Tony Ferguson</td>
+                                <td>UFC 256</td>
+                                <td>Decisão (Unânime)</td>
+                                <td>3</td>
+                            </tr>
+                            <tr>
+                                <td class="table-vitoria">Vitória</td>
+                                <td>Kevin Lee</td>
+                                <td>UFC Fight Night 170</td>
+                                <td>Finalização (Guilhotina)</td>
+                                <td>3</td>
+                            </tr>
+                            <tr>
+                                <td class="table-vitoria">Vitória</td>
+                                <td>Jim Miller</td>
+                                <td>UFC on FOX 31</td>
+                                <td>Finalização (Mata-leão)</td>
+                                <td>1</td>
+                            </tr>
+                            <tr>
+                                <td class="table-vitoria">Vitória</td>
+                                <td>Clay Guida</td>
+                                <td>UFC 225</td>
+                                <td>Finalização (Guilhotina)</td>
+                                <td>1</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="alert alert-warning mt-4 bg-dark text-warning border-warning">
+                    <p class="mb-0"><strong>Nota:</strong> Charles Oliveira detém o recorde de maior número de finalizações (16) e maior número de bônus de performance na história do UFC.</p>
+                </div>
+            </section>
+
+            <section class="mt-5">
+                <h3 class="text-primary h4">Resumo do Cartel (MMA Profissional)</h3>
+                <div class="row text-center g-3">
+                    <div class="col-6 col-md-3">
+                        <div class="p-3 bg-dark border border-secondary rounded">
+                            <h4 class="display-6 fw-bold text-success">34</h4>
+                            <p class="mb-0 text-muted">Vitórias</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="p-3 bg-dark border border-secondary rounded">
+                            <h4 class="display-6 fw-bold text-info">21</h4>
+                            <p class="mb-0 text-muted">Finalizações</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="p-3 bg-dark border border-secondary rounded">
+                            <h4 class="display-6 fw-bold text-danger">10</h4>
+                            <p class="mb-0 text-muted">KO/TKO</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="p-3 bg-dark border border-secondary rounded">
+                            <h4 class="display-6 fw-bold text-primary">3</h4>
+                            <p class="mb-0 text-muted">Decisões</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="mt-5 p-4 bg-dark text-center border-top border-secondary rounded-bottom">
+            <p class="mb-1"><a href="index.html" class="text-decoration-none fw-bold">Voltar para a Página Inicial</a></p>
+            <p class="text-muted small">&copy; 2026 - Desenvolvido por Samueis (Prates e Soares)</p>
+        </footer>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
